@@ -1,2 +1,2 @@
 name "Visible GUI"
-about `Adds Translucent UI Elements`
+about `Adds Improved Translucent UI Elements`
