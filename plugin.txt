@@ -1,0 +1,2 @@
+name "Visible GUI"
+about `Adds Translucent UI Elements`

@@ -1,0 +1,62 @@
+# Copyright (c) 2017 by Michael Zahniser
+#
+# Endless Sky is free software: you can redistribute it and/or modify it under the
+# terms of the GNU General Public License as published by the Free Software
+# Foundation, either version 3 of the License, or (at your option) any later version.
+#
+# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
+# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+# PARTICULAR PURPOSE. See the GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License along with
+# this program. If not, see <https://www.gnu.org/licenses/>.
+
+rating "combat"
+	"harmless (0/21)"
+	"mostly harmless (1/21)"
+	"not entirely helpless (2/21)"
+	"borderline competent (3/21)"
+	"almost dangerous (4/21)"
+	"moderately intimidating (5/21)"
+	"not to be trifled with (6/21)"
+	"seasoned fighter (7/21)"
+	"respected enemy (8/21)"
+	"force to be reckoned with (9/21)"
+	"fearsome scrapper (10/21)"
+	"formidable adversary (11/21)"
+	"dread warrior (12/21)"
+	"veteran battle-lord (13/21)"
+	"legendary foe (14/21)"
+	"war-hungry lunatic (15/21)"
+	"absurdly bloodthirsty (16/21)"
+	"terror of the galaxy (17/21)"
+	"inconceivably destructive (18/21)"
+	"agent of mass extinction (19/21)"
+	"genocidal maniac (20/21)"
+	"destroyer of worlds (21/21)"
+
+
+
+rating "cargo attractiveness"
+	"minimal (0/9)"
+	"slim pickings (1/9)"
+	"fair amount (2/9)"
+	"profitable (3/9)"
+	"quite valuable (4/9)"
+	"abundant (5/9)"
+	"bountiful (6/9)"
+	"tons of plunder (7/9)"
+	"copious wealth (8/9)"
+	"untold riches (9/9)"
+
+rating "armament deterrence"
+	"sitting duck (0/9)"
+	"minimal weaponry (1/9)"
+	"puny defenses (2/9)"
+	"somewhat vulnerable (3/9)"
+	"well-protected (4/9)"
+	"reasonably dangerous (5/9)"
+	"heavily armed (6/9)"
+	"serious threat (7/9)"
+	"deadly armament (8/9)"
+	"unassailable (9/9)"
